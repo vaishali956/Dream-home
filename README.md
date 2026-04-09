@@ -1,4 +1,4 @@
- 📌 Project Overview
+# 📌 Project Overview
 
 Dream Home is a full-stack property listing web application that allows users to explore, add, and manage real estate listings. The platform helps users find their ideal home by providing detailed property information such as price, location, and images.
 
